@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-06-22T11:45:26.523711+00:00",
+  "source_dataset": "kurunegala_enhanced_land_dataset_original.csv",
+  "source_backup": "kurunegala_enhanced_land_dataset_original.csv",
+  "output_dataset": "kurunegala_enhanced_land_dataset.csv",
+  "method": "Feature-driven target recalibration plus non-leaky real-estate feature enrichment.",
+  "row_count": 1371,
+  "added_columns": [
+    "latitude",
+    "longitude",
+    "nearest_town",
+    "zoning",
+    "road_width_ft",
+    "frontage_ft",
+    "distance_to_main_road_km",
+    "commercial_activity_score",
+    "recent_sales_count",
+    "flood_risk",
+    "land_shape"
+  ],
+  "updated_columns": [
+    "Price_Per_Perch",
+    "Total_Price",
+    "price_per_perch_lkr_million",
+    "total_price_lkr_million",
+    "market_segment"
+  ],
+  "original_price_mean": 1312854.978118162,
+  "enhanced_price_mean": 1847184.5382932166,
+  "original_price_std": 648331.4301303998,
+  "enhanced_price_std": 431789.2439941352,
+  "note": "The target is now generated from observable property/location features, so ML models can learn price patterns without target-derived leakage."
+}

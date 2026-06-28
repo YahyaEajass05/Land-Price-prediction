@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+*/node_modules/
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+!.env.example
+*/.env
+*/.env.*
+!*/.env.example
+
+# Build output and caches
+.next/
+.next-*/
+*/.next/
+*/.next-*/
+out/
+build/
+dist/
+coverage/
+.turbo/
+.cache/
+*.tsbuildinfo
+
+# Python cache
+__pycache__/
+*/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and temporary files
+*.log
+.tmp/
+tmp/
+temp/
+
+# Local editor and agent state
+.vscode/
+.idea/
+.agents/
+.codex/
+skills-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db

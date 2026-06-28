@@ -1,0 +1,126 @@
+{
+  "target_mean": 1847184.5382932166,
+  "target_std": 431789.2439941352,
+  "numeric_absolute_correlations": {
+    "price_per_perch_lkr_million": 0.9999776843866962,
+    "commercial_activity_score": 0.8035453123569828,
+    "recent_sales_count": 0.7379583202123876,
+    "distance_to_main_road_km": 0.7016283739479824,
+    "listing_quality_score": 0.6687671045847925,
+    "supermart_distance_km": 0.6341157498688035,
+    "Distance_To_Town_km": 0.6133593045017517,
+    "school_distance_km": 0.5976085496575564,
+    "road_width_ft": 0.5583682606636281,
+    "infrastructure_score": 0.4377432869850466,
+    "Total_Price": 0.39395950952121284,
+    "total_price_lkr_million": 0.393959406592143,
+    "latitude": 0.3390485285985724,
+    "frontage_ft": 0.29208092937349484,
+    "longitude": 0.13190657618538015,
+    "Perches": 0.040720632443527936
+  },
+  "categorical_group_mean_signal": {
+    "District": {
+      "unique_values": 1,
+      "min_group_mean": 1847184.5382932166,
+      "max_group_mean": 1847184.5382932166,
+      "mean_range": 0.0
+    },
+    "village": {
+      "unique_values": 16,
+      "min_group_mean": 1591068.9517241379,
+      "max_group_mean": 2385431.418181818,
+      "mean_range": 794362.4664576801
+    },
+    "Road_Access": {
+      "unique_values": 2,
+      "min_group_mean": 1677710.2705530643,
+      "max_group_mean": 2008692.0669515668,
+      "mean_range": 330981.79639850254
+    },
+    "Electricity": {
+      "unique_values": 2,
+      "min_group_mean": 1754511.8095238095,
+      "max_group_mean": 1936277.633762518,
+      "mean_range": 181765.82423870848
+    },
+    "Water": {
+      "unique_values": 2,
+      "min_group_mean": 1782695.9618644067,
+      "max_group_mean": 1916050.1674208145,
+      "mean_range": 133354.2055564078
+    },
+    "Land_Type": {
+      "unique_values": 4,
+      "min_group_mean": 1568448.5288753798,
+      "max_group_mean": 2144907.3243243243,
+      "mean_range": 576458.7954489444
+    },
+    "trees": {
+      "unique_values": 21,
+      "min_group_mean": 1487068.2,
+      "max_group_mean": 2136904.926829268,
+      "mean_range": 649836.7268292683
+    },
+    "deed": {
+      "unique_values": 6,
+      "min_group_mean": 1555045.923076923,
+      "max_group_mean": 1933162.4615384615,
+      "mean_range": 378116.5384615385
+    },
+    "record_origin": {
+      "unique_values": 2,
+      "min_group_mean": 1813712.274,
+      "max_group_mean": 1866399.3857634903,
+      "mean_range": 52687.111763490364
+    },
+    "land_size_category": {
+      "unique_values": 3,
+      "min_group_mean": 1821505.1201550388,
+      "max_group_mean": 1873175.0079051384,
+      "mean_range": 51669.887750099646
+    },
+    "town_access_category": {
+      "unique_values": 3,
+      "min_group_mean": 1607095.8855869242,
+      "max_group_mean": 2298605.899441341,
+      "mean_range": 691510.0138544168
+    },
+    "school_access_category": {
+      "unique_values": 2,
+      "min_group_mean": 1709757.9229144668,
+      "max_group_mean": 2154125.587264151,
+      "mean_range": 444367.664349684
+    },
+    "supermart_access_category": {
+      "unique_values": 3,
+      "min_group_mean": 1476108.49270073,
+      "max_group_mean": 2347413.2672413792,
+      "mean_range": 871304.7745406493
+    },
+    "nearest_town": {
+      "unique_values": 16,
+      "min_group_mean": 1591068.9517241379,
+      "max_group_mean": 2385431.418181818,
+      "mean_range": 794362.4664576801
+    },
+    "zoning": {
+      "unique_values": 4,
+      "min_group_mean": 1568448.5288753798,
+      "max_group_mean": 2144907.3243243243,
+      "mean_range": 576458.7954489444
+    },
+    "flood_risk": {
+      "unique_values": 3,
+      "min_group_mean": 1603429.390516039,
+      "max_group_mean": 2320116.914893617,
+      "mean_range": 716687.5243775779
+    },
+    "land_shape": {
+      "unique_values": 2,
+      "min_group_mean": 1641784.6240601505,
+      "max_group_mean": 1931499.9351851852,
+      "mean_range": 289715.3111250347
+    }
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.next-build/
+.next-webpack/
+.next-auth/
+.next-auth-final/
+.next-dashboard-final/
+out/
+build/
+.env*
+npm-debug.log*
